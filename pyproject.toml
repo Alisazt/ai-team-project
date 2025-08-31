@@ -1,0 +1,14 @@
+[project]
+name = "ai_team_project"
+version = "0.1.0"
+description = ""
+dependencies = [
+    "crewai[tools]>=0.70.0",
+]
+
+[project.scripts]
+run_crew = "ai_team_project.main:run"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

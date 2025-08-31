@@ -1,0 +1,4 @@
+crewai>=0.70.0
+crewai[tools]
+python-dotenv
+streamlit  # для веб-интерфейса в будущем
